@@ -1,10 +1,8 @@
-cd ~/.bundle
-git clone ・・・・
+# cd ~/.bundle
+# git clone ・・・・
 
 # vim ~/.vimrc
 # Plugin 'xxxx/dddd'
 # ：w
-
-：PluginInstall
-
-選択後再度、：PluginInstall
+# ：PluginInstall
+# 選択後再度、：PluginInstall
